@@ -8,12 +8,12 @@
 //    "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 
 const profilUcznia = {
-    imieNazwisko: "WPISZ SWOJE IMIĘ I NAZWISKO",
+    imieNazwisko: "Filip Por",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zagadka Trójkąta Prostokątnego (Twierdzenie Pitagorasa)",
-    trescZadania: "Trójkąt prostokątny ma przyprostokątne o długości a = 6 cm oraz b = 8 cm. Oblicz długość przeciwprostokątnej c (wpisz samą liczbę).",
-    wzorMatematyczny: "a² + b² = c²   ⇒   6² + 8² = 36 + 64 = 100",
-    poprawnaOdpowiedz: "10",
-    podpowiedz: "Wyciągnij pierwiastek kwadratowy ze 100!",
+    tytulZadania: "Optymalny koszt serwera w chmurze",
+    trescZadania: "Serwer kosztuje 40 zł miesięcznie. W planie rocznym otrzymujesz 15% rabatu na cały rok. Ile wynosi łączny koszt za 12 miesięcy po rabacie (wpisz samą liczbę)?",
+    wzorMatematyczny: "(40 · 12) · (1 - 0,15) = 480 · 0,85 = 408",
+    poprawnaOdpowiedz: "408",
+    podpowiedz: "Najpierw pomnóż 40 zł przez 12 miesięcy, a następnie odejmij 15% tej kwoty.",
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
