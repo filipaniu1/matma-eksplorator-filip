@@ -21,5 +21,5 @@ const profilUcznia = {
     wzorMatematyczny: "(40 · 12) · (1 - 0,15) = 480 · 0,85 = 408",
     poprawnaOdpowiedz: "408",
     podpowiedz: "Najpierw pomnóż 40 zł przez 12 miesięcy, a następnie odejmij 15% tej kwoty.",
-    wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
+    wdrozenieCloudflare: "AKTYWNE - Wdrożono automatycznie przez Git Push!",
 };
